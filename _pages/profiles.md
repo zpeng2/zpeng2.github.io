@@ -41,6 +41,7 @@ profiles:
 alumni:
   - name: Alireza Khademiyan
     role: M.Sc. Student
+    years: Jan 2025&ndash;Dec 2026
   - name: Jenna Ngan
     role: NSERC Undergraduate Student Research Award
     years: 2024&ndash;2025
