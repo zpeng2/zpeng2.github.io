@@ -38,12 +38,9 @@ profiles:
     image_circular: false # crops the image to make it circular
 
 
-  - align: left
-    image: Khademiyan.jpg
-    content: khademiyan.md
-    image_circular: false # crops the image to make it circular
-
 alumni:
+  - name: Alireza Khademiyan
+    role: M.Sc. Student
   - name: Jenna Ngan
     role: NSERC Undergraduate Student Research Award
     years: 2024&ndash;2025
