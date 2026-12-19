@@ -2,13 +2,13 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank # the website title (if blank, full name will be used instead)
+title: Zhiwei Peng – Peng Lab for Soft and Active Matter
 first_name: Zhiwei
 middle_name: 
 last_name: Peng
 contact_note: 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Active Matter | Fluid and Statistical Mechanics.
+  Zhiwei Peng is an Assistant Professor of Chemical and Materials Engineering at the University of Alberta. The Peng Lab studies soft and active matter, fluid mechanics, and transport phenomena.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 
