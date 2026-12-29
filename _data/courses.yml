@@ -1,0 +1,19 @@
+# Courses shown on the teaching page (/teaching/).
+# To add a course, copy one block and edit it. Years are listed newest first;
+# within a year, courses appear in the order of this file.
+# url and description are optional. Without a url, the title is not a link.
+
+- title: "CHE 318: Mass Transfer"
+  year: 2027
+  term: Winter 2027
+  school: University of Alberta
+  url: https://zhiweipeng.com/che318/
+  description: Diffusion, unsteady-state mass transfer, mass transfer coefficients, packed bed columns, humidification, and cooling towers.
+
+- title: "CHE 611: Advanced Transport Phenomena"
+  year: 2027
+  term: Winter 2027
+  school: University of Alberta
+  # Remove the "# " below when the CHE 611 site is live, to turn the title into a link.
+  # url: https://zhiweipeng.com/che611/
+  description: Generalized equations for fluid mechanics, heat transfer, and mass transfer, with special topics in non-Newtonian flow and forced diffusion.
