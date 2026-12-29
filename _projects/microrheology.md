@@ -1,7 +1,7 @@
 ---
 layout: page
 title: microrheology
-description: microrheology of and fluctuations in passive and active colloidal matter
+description: Microrheology of and fluctuations in passive and active colloidal matter.
 img: assets/img/rotational-microrheology.jpg
 importance: 2
 category: work

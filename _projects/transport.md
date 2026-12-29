@@ -1,7 +1,7 @@
 ---
 layout: page
 title: transport processes 
-description: transport of passive and active matter in complex fluidic environments
+description: Transport of passive and active matter in complex fluidic environments.
 img: assets/img/ABP-fluctuating-channel.jpg 
 importance: 1
 category: work

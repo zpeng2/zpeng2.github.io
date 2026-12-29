@@ -2,7 +2,7 @@
 layout: profiles
 permalink: /people/
 title: people
-description: members of the Peng group
+description: Members of the Peng group.
 nav: true
 nav_order: 9
 
